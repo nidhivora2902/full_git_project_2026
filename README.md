@@ -1,6 +1,12 @@
-# full\_git\_project\_2026
+# Git Advanced Workflow
 
-My git project for 2026
+This is a sample project.
 
-This is my fit project for 2026.
+## Features
+- HTML structure
+- CSS styling
+- Backend feature
+
+## Author
+Nidhi Vora
 
