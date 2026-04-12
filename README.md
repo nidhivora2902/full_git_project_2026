@@ -2,5 +2,5 @@
 
 My git project for 2026
 
-This is my fit project for 2026.
+This is MAIN branch version 
 
