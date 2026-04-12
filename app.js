@@ -1,5 +1,1 @@
-function greet() {
-    console.log("Welcome to JavaScript");
-}
-
-greet();
+console.log("Hello World");
